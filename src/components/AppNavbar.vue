@@ -7,9 +7,9 @@
             </button>
         <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
             <div class="navbar-nav ms-auto">
-                <a class="nav-link active fs-3" aria-current="page" href="#">{{ home }}</a>
-                <a class="nav-link fs-3" href="#">Nuestros Platos</a>
-                <a class="nav-link fs-3" href="#">Contactos</a>
+                <a class="nav-link text-white active fs-3" aria-current="page" href="#">{{ home }}</a>
+                <a class="nav-link text-white fs-3" href="#">Nuestros Platos</a>
+                <a class="nav-link text-white fs-3" href="#">Contactos</a>
             </div>
         </div>
     </div>

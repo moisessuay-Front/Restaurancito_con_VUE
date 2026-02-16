@@ -1,5 +1,11 @@
 <template>
     <main>
+        <div class="container mb-5">
+            <ToggleButton texto="Ver Seccion" @toggle = "mostrar = !mostrar"/>
+            <ToggleSection
+                v-if = "mostrar" 
+            />
+        </div>
         <section class="container mb-5">
             <h2 class="text-center text-black my-5 display-5 fw-normal">{{ subtitulo }}</h2>
             <div class="row gap-5 justify-content-evenly">
@@ -32,6 +38,8 @@ const subtitulo = ref ("Nuestros Platos")
 
 //importar imagenes
 import papasfritas from '@/assets/img/papasfritas1.0.webp'
+import ToggleButton from './ToggleButton.vue'
+import ToggleSection from './ToggleSection.vue'
 
 
 const cards = ref([
@@ -73,7 +81,7 @@ const cards = ref([
     }
 ])
 
-
+const mostrar = ref(false)
 
 </script>
 
