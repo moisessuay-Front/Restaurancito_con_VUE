@@ -1,0 +1,12 @@
+@import './base.css';
+
+body {
+  background-color: white;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+
+.bg-barraedit {
+    background-color: darkblue;
+}
